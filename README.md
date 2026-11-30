@@ -40,7 +40,7 @@ ovs_perf | Test two containers connecting through OpenvSwitch with iperf
 save_all_images | Save all local Docker images into tar.gz files.
 restore_images | This script will load into the tar.gz files as images.
 
-## [golang](golnag)
+## [golang](golang)
 Some golang examples
 
 Name | Description
